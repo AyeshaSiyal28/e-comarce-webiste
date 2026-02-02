@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+
+.container{
+    width: 90%;
+    margin: auto;
+}
+/* header .top-strip{
+    border-top: 1px solid rgb(0,0,0,0.1);
+    border-bottom: 1px solid rgb(0,0,0,0.1);
+} */
+body{
+    background-color: rgb(245, 240, 240);
+    overflow-x: hidden;
+    
+}
+.link:hover{
+     color: #ff5252;
+}
+.searchbox{
+    background-color: #e5e5e5;
+    width: 100%;
+    height: 50px;
+    border-radius: 5px;
+}
+.MuiBadge-badge{
+      background-color: #ff5252;
+      color: #ffff;
+}
+.sliderhome{
+    overflow: inherit !important;
+}
+
+.swiper-button-prev,.swiper-button-next{
+    background-color: #fff;
+    min-width: 45px;
+    border-radius: 50%;
+    color: #000; 
+    box-shadow: 0 1px 3px #0000001f, 0 1px 2px #0000003d !important;
+}
+.swiper-button-prev:after,.swiper-button-next:after{
+    font-size: 10px !important;
+    color: #000;
+}
+.catslider{
+    overflow: inherit !important;
+}
+.catslider .swiper-button-prev{
+    height: 25px;
+    width: 25px;
+    min-width: 25px;
+    color: #000;
+}
+.catslider .swiper-button-next{
+    height: 25px;
+    width: 25px;
+    min-width: 25px;
+    color: #000;
+}
+.catslider .item:hover img{
+    transform: scale(1.2);
+}
+.MuiTabs-indicator{
+    background-color: #ff5252 !important;
+}
+.MuiTab-textColorPrimary.Mui-selected{
+    color: #ff5252 !important;
+}
+.productslider .swiper-wrapper{
+    padding: 15px;
+    margin-left: -15px;
+    margin-right: -15px;
+}
