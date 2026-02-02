@@ -74,12 +74,10 @@ const Home = () => {
         </div>
       </section>
 
+      <ProductSlider />
+      <ProductSlider />
       <br />
-      <br />
-      <br />
-      <br />
-      <br />
-      <br />
+
     </>
   );
 };
