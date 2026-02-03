@@ -6,6 +6,7 @@ import AdsBannerSlider from "../../components/AdsBannerSlider";
 import Tabs from "@mui/material/Tabs";
 import Tab from "@mui/material/Tab";
 import ProductSlider from "../../components/ProductSlider";
+import Advertising from "../../components/Advertising";
 const Home = () => {
   const [value, setValue] = React.useState(0);
 
@@ -71,12 +72,15 @@ const Home = () => {
             <p className="font-bold text-[25px]">- Only $200*</p>
           </div>
           <AdsBannerSlider item={4} />
-        </div>
-      </section>
-
-      <ProductSlider />
+          <ProductSlider />
       <ProductSlider />
       <br />
+      <Advertising />
+        </div>
+     
+      </section>
+
+    
 
     </>
   );
