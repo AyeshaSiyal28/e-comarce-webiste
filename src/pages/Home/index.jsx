@@ -7,6 +7,7 @@ import Tabs from "@mui/material/Tabs";
 import Tab from "@mui/material/Tab";
 import ProductSlider from "../../components/ProductSlider";
 import Advertising from "../../components/Advertising";
+import Adverrightside from "../../components/Adverrightside";
 const Home = () => {
   const [value, setValue] = React.useState(0);
 
@@ -75,9 +76,17 @@ const Home = () => {
           <ProductSlider />
       <ProductSlider />
       <br />
+      <div className="flex gap-20">
       <Advertising />
+      <Adverrightside />
+      </div>
+      <ProductSlider />
+      <AdsBannerSlider item={4} />
+      <ProductSlider />
+      <ProductSlider />
+      <ProductSlider />
+      <ProductSlider />
         </div>
-     
       </section>
 
     

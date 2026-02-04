@@ -1,103 +1,75 @@
-import React, { useRef, useState } from 'react';
+import React, { useRef, useState } from "react";
 // Import Swiper React components
-import { Swiper, SwiperSlide } from 'swiper/react';
+import { Swiper, SwiperSlide } from "swiper/react";
 
 // Import Swiper styles
-import 'swiper/css/pagination';
-import 'swiper/css/navigation';
-import image1 from '../../assets/adver1.jpg'
-import '../Advertising/';
-import Adver from '../../assets/adver1.jpg'
+import "swiper/css/pagination";
+import "swiper/css/navigation";
+import image1 from "../../assets/adver1.jpg";
+import "../Advertising/";
+import "../Advertising/Styel.css";
 // import required modules
-import { Parallax, Pagination, Navigation } from 'swiper/modules';
+import { Parallax, Pagination, Navigation, Autoplay } from "swiper/modules";
 
 export default function Advertising() {
   return (
     <>
-    <div className='home-slider'>
-      <Swiper
-        style={{
-          '--swiper-navigation-color': '#fff',
-          '--swiper-pagination-color': '#fff',
-          
-        }}
-        speed={600}
-        parallax={true}
-        pagination={{
-          clickable: true,
-        }}
-        navigation={true}
-        modules={[Parallax, Pagination, Navigation]}
-        className="mySwiper"
-      >
-        <div
-          slot="container-start"
-          className="parallax-bg"
+      <div className="home-slider">
+        <Swiper
           style={{
-            'background-image':
-              `url(${image1})`,
-              
+            "--swiper-navigation-color": "#fff",
+            "--swiper-pagination-color": "#fff",
           }}
-          data-swiper-parallax="-23%"
-        ></div>
-        <SwiperSlide>
-          <div className="title" data-swiper-parallax="-300">
-            Slide 1
-          </div>
+          speed={600}
+          parallax={true}
+          pagination={{
+            clickable: true,
+          }}
+          navigation={true}
+          modules={[Parallax, Pagination, Navigation]}
+          className="mySwiper"
+        >
+          <div
+            slot="container-start"
+            className="parallax-bg"
+            style={{
+              "background-image": `url(${image1})`,
+            }}
+            data-swiper-parallax="-23%"
+          ></div>
+          <SwiperSlide>
+            <div className="subtitle" data-swiper-parallax="-200">
+              Big saving days sale
+            </div>
+            <div className="title" data-swiper-parallax="-300">
+              Apple iPhone 13 128 GB, <br />Pink
+            </div>
+            <div className="text" data-swiper-parallax="-100">
+              <p>
+               Starting At Only  <span className="text-span">$35,500,00</span>
+              </p>
+            </div>
+            <div className="button">
+                <button>SHOP NOW</button>
+            </div>
+          </SwiperSlide>
+          <SwiperSlide>
           <div className="subtitle" data-swiper-parallax="-200">
-            Subtitle
-          </div>
-          <div className="text" data-swiper-parallax="-100">
-            <p>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam
-              dictum mattis velit, sit amet faucibus felis iaculis nec. Nulla
-              laoreet justo vitae porttitor porttitor. Suspendisse in sem justo.
-              Integer laoreet magna nec elit suscipit, ac laoreet nibh euismod.
-              Aliquam hendrerit lorem at elit facilisis rutrum. Ut at
-              ullamcorper velit. Nulla ligula nisi, imperdiet ut lacinia nec,
-              tincidunt ut libero. Aenean feugiat non eros quis feugiat.
-            </p>
-          </div>
-        </SwiperSlide>
-        <SwiperSlide>
-          <div className="title" data-swiper-parallax="-300">
-            Slide 2
-          </div>
-          <div className="subtitle" data-swiper-parallax="-200">
-            Subtitle
-          </div>
-          <div className="text" data-swiper-parallax="-100">
-            <p>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam
-              dictum mattis velit, sit amet faucibus felis iaculis nec. Nulla
-              laoreet justo vitae porttitor porttitor. Suspendisse in sem justo.
-              Integer laoreet magna nec elit suscipit, ac laoreet nibh euismod.
-              Aliquam hendrerit lorem at elit facilisis rutrum. Ut at
-              ullamcorper velit. Nulla ligula nisi, imperdiet ut lacinia nec,
-              tincidunt ut libero. Aenean feugiat non eros quis feugiat.
-            </p>
-          </div>
-        </SwiperSlide>
-        <SwiperSlide>
-          <div className="title" data-swiper-parallax="-300">
-            Slide 3
-          </div>
-          <div className="subtitle" data-swiper-parallax="-200">
-            Subtitle
-          </div>
-          <div className="text" data-swiper-parallax="-100">
-            <p>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam
-              dictum mattis velit, sit amet faucibus felis iaculis nec. Nulla
-              laoreet justo vitae porttitor porttitor. Suspendisse in sem justo.
-              Integer laoreet magna nec elit suscipit, ac laoreet nibh euismod.
-              Aliquam hendrerit lorem at elit facilisis rutrum. Ut at
-              ullamcorper velit. Nulla ligula nisi, imperdiet ut lacinia nec,
-              tincidunt ut libero. Aenean feugiat non eros quis feugiat.
-            </p>
-          </div>
-        </SwiperSlide>
-      </Swiper>
+              Big saving days sale
+            </div>
+            <div className="title" data-swiper-parallax="-300">
+            Buy New Trend Women <br /> Black Cotton Blend Top |<br /> top for women top...
+            </div>
+            <div className="text" data-swiper-parallax="-100">
+              <p>
+               Starting At Only  <span className="text-span">$155,00,00</span>
+              </p>
+            </div>
+            <div className="button">
+                <button>SHOP NOW</button>
+            </div>
+          </SwiperSlide>
+        </Swiper>
       </div>
     </>
   );
