@@ -9,7 +9,7 @@ import image1 from "../../assets/adver1.jpg";
 import "../Advertising/";
 import "../Advertising/Styel.css";
 // import required modules
-import { Parallax, Pagination, Navigation, Autoplay } from "swiper/modules";
+import { Parallax, Pagination, Navigation, } from "swiper/modules";
 
 export default function Advertising() {
   return (

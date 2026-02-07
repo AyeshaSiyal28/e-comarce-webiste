@@ -8,6 +8,7 @@ import Tab from "@mui/material/Tab";
 import ProductSlider from "../../components/ProductSlider";
 import Advertising from "../../components/Advertising";
 import Adverrightside from "../../components/Adverrightside";
+import Blogs from "../../components/Blogs";
 const Home = () => {
   const [value, setValue] = React.useState(0);
 
@@ -87,6 +88,12 @@ const Home = () => {
       <ProductSlider />
       <ProductSlider />
         </div>
+        <div className="container">
+              <Blogs />
+        </div> <br />
+        <br />
+        <br />
+        <br />
       </section>
 
     
