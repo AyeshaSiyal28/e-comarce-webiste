@@ -9,6 +9,7 @@ import ProductSlider from "../../components/ProductSlider";
 import Advertising from "../../components/Advertising";
 import Adverrightside from "../../components/Adverrightside";
 import Blogs from "../../components/Blogs";
+import Footer from "../../components/Footer";
 const Home = () => {
   const [value, setValue] = React.useState(0);
 
@@ -90,10 +91,13 @@ const Home = () => {
         </div>
         <div className="container">
               <Blogs />
-        </div> <br />
+        </div>
         <br />
-        <br />
-        <br />
+
+      </section>
+
+      <section>
+        <Footer />
       </section>
 
     
